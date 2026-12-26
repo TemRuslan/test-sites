@@ -75,7 +75,8 @@ section[id]{scroll-margin-top:92px}
 @keyframes glow{50%{opacity:.6;transform:scale(1.14)}}
 .hero-text{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(40px,5vw,68px) 24px 0}
 .hero h1{max-width:15em;font-size:clamp(36px,5.7vw,82px);line-height:1.02;letter-spacing:-.05em}
-.hero p{max-width:30em;margin-top:20px;font-size:clamp(18px,1.6vw,22px);line-height:1.4;color:#F3DDE2;text-wrap:balance}
+.hero p{max-width:34em;margin-top:20px;font-size:clamp(18px,1.6vw,22px);line-height:1.4;color:#F3DDE2;text-wrap:balance}
+.nb{white-space:nowrap}
 .hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
 
 /* работы */
@@ -120,6 +121,9 @@ section[id]{scroll-margin-top:92px}
 .law-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,56px);margin-top:clamp(32px,4vw,56px)}
 .law-item h3{font-size:clamp(56px,8.6vw,128px);line-height:.95;letter-spacing:-.065em;font-weight:500;color:transparent;background:linear-gradient(#FFE0B4 12%,#FFA878 52%,#F2705A 92%);-webkit-background-clip:text;background-clip:text}
 .law-item p{max-width:27em;margin-top:20px;color:#F3DDE2}
+.law-own{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(32px,4vw,56px);align-items:baseline;padding-top:clamp(24px,3vw,36px);border-top:1px solid rgba(255,255,255,.18)}
+.law-own h3{font-size:clamp(25px,2.4vw,34px);line-height:1.15;letter-spacing:-.035em}
+.law-own p{max-width:27em;color:#F3DDE2}
 .law-send{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(32px,4vw,56px);padding:clamp(24px,3vw,40px);border-radius:28px;background:rgba(255,255,255,.1)}
 .law-send h3{font-size:clamp(25px,2.4vw,34px);line-height:1.15;letter-spacing:-.035em}
 .law-send ul{grid-row:span 2}
@@ -173,6 +177,9 @@ section[id]{scroll-margin-top:92px}
 .call::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(170deg,#1B0719,#4A1038 60%,#A82A4A);opacity:calc(var(--p,.6)*.75)}
 .call .sun{z-index:-1;right:-34px;top:calc(var(--p,.8)*96% - 8%);width:170px;aspect-ratio:1;background:radial-gradient(circle at 50% 40%,#FFE9C2,#FFC07F 60%,#FF9A63);box-shadow:0 0 90px 34px rgba(255,150,96,.45)}
 .big{color:#fff;text-decoration:none;font-size:clamp(25px,3vw,44px);font-weight:600;line-height:1.3;letter-spacing:-.045em;white-space:nowrap}
+.hours{margin:4px 0 20px;font-size:17px;line-height:1.4;color:#F3DDE2}
+.mail2{margin-top:4px;color:#fff;font-size:clamp(19px,1.7vw,24px);line-height:1.4;letter-spacing:-.025em;text-decoration:none}
+.mail2:hover{text-decoration:underline;text-underline-offset:.15em}
 .big:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
 .call p{margin-top:auto;max-width:19em;font-size:19px;line-height:1.4}
 .call .btn{margin-top:22px}
@@ -227,7 +234,7 @@ section[id]{scroll-margin-top:92px}
   .hero p{margin-top:16px}
   .hero-btns{flex-direction:column;width:100%;max-width:320px;margin-top:22px;gap:8px}
   .head{margin-bottom:22px;padding:0 8px}
-  .major,.law-grid,.law-send,.fields{grid-template-columns:1fr}
+  .major,.law-grid,.law-own,.law-send,.fields{grid-template-columns:1fr}
   .card,.form,.ok,.doc{border-radius:26px}
   .card-body{padding:22px 20px 20px}
   .card .add{align-self:stretch}
@@ -240,8 +247,7 @@ section[id]{scroll-margin-top:92px}
   .plus{left:auto;right:16px;bottom:18px}
   .law{border-radius:28px;padding:34px 20px 20px}
   .law-send{margin:0 -8px;padding:24px 20px}
-  .switch{display:flex}
-  .switch label{flex:1 1 auto}
+  .switch{display:grid;grid-template-columns:1fr 1fr}
   .switch span{justify-content:center;padding:0 8px;font-size:16px}
   .send .btn{width:100%}
   .place{border-radius:28px}
@@ -254,7 +260,7 @@ section[id]{scroll-margin-top:92px}
   .call p{margin-top:18px;font-size:17px}
   .call .btn{align-self:stretch}
   .firm{grid-template-columns:1fr;gap:22px;padding:28px 20px 26px}
-  .firm dl{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}
+  .firm dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
   .firm .wide-dd{grid-column:1/-1}
   .bar{left:8px;right:8px;bottom:8px;transform:none;justify-content:space-between;gap:10px;padding-left:18px;font-size:16px}
   .bar .btn{padding:0 16px}
