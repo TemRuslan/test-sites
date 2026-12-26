@@ -7,8 +7,9 @@
   --act:#C92850;      /* вишнёвый, действие */
   --act-d:#A81D40;
   --peach:#FFB692;
-  --haze:#F7E1E4;     /* дымка */
-  --page:#F6F3F5;
+  --haze:#FBDDD3;     /* дымка */
+  --page:#FCF1EC;      /* утренний свет, фон страницы */
+  --field:#F8EAE4;     /* поля и плашки на белом */
   --tile:#fff;
   --ink:#22101E;
   --mute:#6B5A66;
@@ -44,7 +45,7 @@ section[id]{scroll-margin-top:92px}
 .btn-glass{background:rgba(38,10,34,.42);color:#fff}
 .btn-glass:hover{background:rgba(38,10,34,.6)}
 .btn-haze{background:var(--haze);color:var(--act-d)}
-.btn-haze:hover{background:#F2CFD5}
+.btn-haze:hover{background:#F7CBBE}
 
 /* шапка */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:32px;max-width:1440px;margin:0 auto;padding:12px 12px;background:var(--page)}
@@ -52,7 +53,7 @@ section[id]{scroll-margin-top:92px}
 .logo svg{width:42px;height:42px}
 .nav{display:flex;gap:6px;margin-right:auto}
 .nav a{padding:11px 14px;border-radius:13px;color:var(--ink);text-decoration:none;font-size:17px;white-space:nowrap}
-.nav a:hover{background:#EBE4E9}
+.nav a:hover{background:#F6E2DA}
 .top-tel{color:var(--ink);text-decoration:none;font-weight:500;font-size:17px;white-space:nowrap}
 
 /* первый экран: рассвет за каркасом. Базовые стили описывают утро, анимация приходит к нему из ночи */
@@ -88,7 +89,7 @@ section[id]{scroll-margin-top:92px}
 .card h3{font-size:clamp(27px,2.7vw,38px);line-height:1.1;letter-spacing:-.04em}
 .card p{max-width:34em;margin-top:12px;color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 26px}
-.tags li{padding:7px 13px;border-radius:10px;background:var(--page);font-size:16px}
+.tags li{padding:7px 13px;border-radius:10px;background:var(--field);font-size:16px}
 .card .add{align-self:flex-start;margin-top:auto}
 .card.on .add{background:var(--act);color:#fff}
 
@@ -101,11 +102,11 @@ section[id]{scroll-margin-top:92px}
 .tile img{width:50%;height:100%;position:absolute;right:0;top:0;object-fit:cover}
 .wide{grid-column:span 2}
 .wide:has(img)>div{max-width:50%}
-.haze{background:linear-gradient(115deg,#F7E1E4,#FFDCC2)}
+.haze{background:linear-gradient(115deg,#FAD3CC,#FFDDBB)}
 .haze p{color:#6A4353;max-width:20em}
 .plus{position:absolute;left:20px;bottom:20px;width:48px;height:48px;border:0;border-radius:15px;background:var(--haze);color:var(--act-d);cursor:pointer;transition:background-color .15s,color .15s}
 .haze .plus{background:#fff}
-.plus:hover{background:#F2CFD5}
+.plus:hover{background:#F7CBBE}
 .plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2.5px;border-radius:2px;background:currentColor;transform:translate(-50%,-50%);transition:transform .2s,width .2s}
 .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
 .tile.on .plus{background:var(--act);color:#fff}
@@ -134,18 +135,18 @@ section[id]{scroll-margin-top:92px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip,.switch label{position:relative;cursor:pointer}
 .chip input,.switch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.chip span{display:flex;align-items:center;min-height:48px;padding:0 18px;border-radius:15px;background:var(--page);font-size:17px;transition:background-color .15s,color .15s}
+.chip span{display:flex;align-items:center;min-height:48px;padding:0 18px;border-radius:15px;background:var(--field);font-size:17px;transition:background-color .15s,color .15s}
 .chip:hover span{background:var(--haze)}
 .chip input:checked+span{background:var(--act);color:#fff}
 .chip input:focus-visible+span,.switch input:focus-visible+span{outline:3px solid #E8708A;outline-offset:2px}
-.switch{display:inline-flex;padding:5px;border-radius:18px;background:var(--page)}
+.switch{display:inline-flex;padding:5px;border-radius:18px;background:var(--field)}
 .switch span{display:flex;align-items:center;min-height:46px;padding:0 22px;border-radius:13px;font-size:17px;white-space:nowrap}
 .switch input:checked+span{background:#fff;font-weight:500;box-shadow:0 1px 5px rgba(38,10,34,.16)}
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:20px var(--gap)}
 .full{grid-column:1/-1}
 .field label{display:block;margin-bottom:7px;font-size:17px}
 .field small{font-size:15px;color:var(--mute)}
-.field input,.field textarea{width:100%;min-height:58px;padding:15px 18px;border:2px solid transparent;border-radius:16px;background:var(--page);color:var(--ink);font:400 18px/1.4 Inter,system-ui,sans-serif}
+.field input,.field textarea{width:100%;min-height:58px;padding:15px 18px;border:2px solid transparent;border-radius:16px;background:var(--field);color:var(--ink);font:400 18px/1.4 Inter,system-ui,sans-serif}
 .field textarea{display:block;resize:vertical}
 .field input:focus,.field textarea:focus{outline:0;border-color:var(--act);background:#fff}
 [aria-invalid=true]{border-color:var(--red)!important}
@@ -199,10 +200,11 @@ section[id]{scroll-margin-top:92px}
 .doc ul{list-style:disc;padding-left:22px}
 .doc li+li{margin-top:6px}
 .doc table{width:100%;border-collapse:collapse;margin-top:8px}
-.doc th,.doc td{padding:14px 16px 14px 0;border-bottom:1px solid #E9E1E6;text-align:left;vertical-align:top;font-size:17px;line-height:1.45}
+.doc th,.doc td{padding:14px 16px 14px 0;border-bottom:1px solid #F0DFD8;text-align:left;vertical-align:top;font-size:17px;line-height:1.45}
 .doc th{font-weight:600}
 
 @media (max-width:1080px){
+  .call .sun{top:calc(64% + var(--p,.8)*26%)}   /* ниже адреса, чтобы не мешать читать */
   .top{gap:14px}
   .nav{gap:0}
   .nav a{padding:11px 10px;font-size:16px}
@@ -264,7 +266,7 @@ section[id]{scroll-margin-top:92px}
   .foot span{order:9;margin-top:12px}
   .doc table,.doc tbody,.doc tr,.doc td{display:block}
   .doc thead{position:absolute;left:-9999px}
-  .doc tr{padding:14px 0;border-bottom:1px solid #E9E1E6}
+  .doc tr{padding:14px 0;border-bottom:1px solid #F0DFD8}
   .doc td{padding:2px 0;border:0}
   .doc td:first-child{font-weight:600}
 }
