@@ -22,13 +22,13 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"GeneralContractor","name":"ООО «Олимпия»","legalName":"Общество с ограниченной ответственностью «Олимпия»","url":"https://olimpiastroy.ru/","image":"https://olimpiastroy.ru/og-image.jpg","telephone":"+79152868699","email":["olympia1105@mail.ru","krevskiy73@bk.ru"],"openingHours":"Mo-Fr 09:00-18:00","areaServed":["Москва","Россия"],"taxID":"7751334458","address":{"@type":"PostalAddress","postalCode":"123103","addressCountry":"RU","addressLocality":"Москва","streetAddress":"наб. Новикова-Прибоя, д. 3, к. 2, помещ. 5/1"}}
 </script>
 </head>
 <body>
-<a class="skip" href="#raboty">К перечню работ</a>
+<a class="skip" href="#raboty">К направлениям работ</a>
 
 <header class="top">
   <a class="logo" href="./" aria-label="Олимпия, на главную">
@@ -36,8 +36,9 @@
     <span>Олимпия</span>
   </a>
   <nav class="nav" aria-label="Разделы">
-    <a href="#raboty">Работы</a>
+    <a href="#raboty">Направления</a>
     <a href="#zakupki">44-ФЗ и 223-ФЗ</a>
+    <a href="#poryadok">Этапы работ</a>
     <a href="#kontakty">Контакты</a>
   </nav>
   <a class="top-tel" href="tel:+79152868699">+7 (915) 286-86-99</a>
@@ -46,101 +47,128 @@
 
 <main>
 <section class="hero">
-  <div class="sky" aria-hidden="true">
-    <i class="dawn"></i>
-    <i class="stars"></i>
-    <div class="scene">
-      <i class="sun"></i>
-      <picture>
-        <source media="(max-width: 760px)" srcset="img/karkas-mobile.webp" width="1024" height="1536">
-        <img class="frame" src="img/karkas.webp" alt="" width="1536" height="1024" fetchpriority="high">
-      </picture>
-    </div>
-  </div>
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/stroyka-mobile.webp" width="1024" height="1536">
+    <img src="img/stroyka.webp" alt="" width="1536" height="1024" fetchpriority="high">
+  </picture>
   <div class="hero-text">
     <h1>Монолитные работы и&nbsp;благоустройство</h1>
-    <p>Работаем в&nbsp;Москве и&nbsp;по&nbsp;всей России. <br>Берём закупки по&nbsp;<span class="nb">44-ФЗ</span> и&nbsp;<span class="nb">223-ФЗ</span> и&nbsp;частные заказы.</p>
+    <p>Общестроительные работы по&nbsp;<span class="nb">44-ФЗ</span>, <span class="nb">223-ФЗ</span> и&nbsp;частным договорам. Москва и&nbsp;вся Россия.</p>
     <div class="hero-btns">
-      <a class="btn btn-dawn" href="#zayavka">Оставить заявку</a>
+      <a class="btn btn-main" href="#zayavka">Оставить заявку</a>
       <a class="btn btn-glass" href="tel:+79152868699">+7 (915) 286-86-99</a>
     </div>
   </div>
 </section>
 
+<nav class="quick" aria-label="Направления">
+  <a href="#monolit"><b>Монолитные работы</b><span>Фундаменты, каркасы, перекрытия</span></a>
+  <a href="#blago"><b>Благоустройство</b><span>Дорожки, проезды, озеленение</span></a>
+  <a href="#drugie"><b>Общестроительные работы</b><span>Сети, кладка, кровля, фасады</span></a>
+  <a href="#zakupki"><b>44-ФЗ и 223-ФЗ</b><span>Виды работ для заказчиков</span></a>
+</nav>
+
+<section class="about">
+  <p>ООО «Олимпия», подрядчик из&nbsp;Москвы. Строим монолитные конструкции, благоустраиваем территории, прокладываем сети, ведём кровельные и&nbsp;фасадные работы.</p>
+  <dl>
+    <div><dt>Договоры</dt><dd>Контракты по 44-ФЗ и 223-ФЗ, договор подряда</dd></div>
+    <div><dt>География</dt><dd>Москва, вся Россия</dd></div>
+    <div><dt>Сдача работ</dt><dd>КС-2, КС-3, исполнительная документация</dd></div>
+    <div><dt>Реквизиты</dt><dd>ИНН 7751334458, ОГРН 1247700675804</dd></div>
+  </dl>
+</section>
+
 <section class="wrap" id="raboty">
-  <div class="head">
-    <h2>Что мы делаем</h2>
-    <p>Отметьте нужные работы, и они сразу появятся в заявке.</p>
-  </div>
+  <h2>Направления работ</h2>
+  <article class="spec" id="monolit">
+    <img src="img/monolit.jpg" alt="" width="1400" height="933" loading="lazy">
+    <div class="spec-body">
+      <h3>Монолитные работы</h3>
+      <dl>
+          <div><dt>Фундаменты</dt><dd>Плитные, ленточные, свайные ростверки</dd></div>
+          <div><dt>Каркас</dt><dd>Колонны, пилоны, стены, ядра жёсткости, перекрытия, лестничные марши, пандусы</dd></div>
+          <div><dt>Бетон</dt><dd>Классы от B25 до B40, водонепроницаемость от W6, морозостойкость от F150</dd></div>
+          <div><dt>Арматура</dt><dd>A500С и А240, диаметр от 8 до 32 мм, вязаные каркасы и сетки</dd></div>
+          <div><dt>Толщина плит</dt><dd>Перекрытия 180, 200, 220 мм, фундаментные плиты от 600 мм</dd></div>
+          <div><dt>Опалубка</dt><dd>Щитовая для стен и колонн, на телескопических стойках для перекрытий</dd></div>
+          <div><dt>Зимой</dt><dd>Прогрев бетона греющим проводом, журнал температур</dd></div>
+          <div><dt>Контроль</dt><dd>Испытания образцов бетона, исполнительная геодезическая съёмка, СП 70.13330.2012</dd></div>
+      </dl>
+    </div>
+  </article>
+  <article class="spec" id="blago">
+    <img src="img/blago.jpg?v=3" alt="" width="1400" height="933" loading="lazy">
+    <div class="spec-body">
+      <h3>Благоустройство</h3>
+      <dl>
+          <div><dt>Дорожки</dt><dd>Вибропрессованная плитка 60 мм, на проездах 80 мм</dd></div>
+          <div><dt>Основание</dt><dd>Геотекстиль, песок и щебень слоями, уплотнение виброплитой и катком</dd></div>
+          <div><dt>Проезды</dt><dd>Двухслойный асфальтобетон на щебёночном основании, парковочные места</dd></div>
+          <div><dt>Бортовой камень</dt><dd>БР 100.30.15 вдоль проездов, БР 100.20.8 вдоль дорожек и газонов</dd></div>
+          <div><dt>Водоотвод</dt><dd>Уклоны покрытий, лотки, дождеприёмные колодцы</dd></div>
+          <div><dt>Площадки</dt><dd>Детские и спортивные, покрытие из резиновой крошки</dd></div>
+          <div><dt>Озеленение</dt><dd>Плодородный грунт от 15 см, рулонный и посевной газон, деревья, кустарники</dd></div>
+          <div><dt>Норматив</dt><dd>СП 82.13330.2016 «Благоустройство территорий»</dd></div>
+      </dl>
+    </div>
+  </article>
 
-  <div class="major">
-    <article class="card" data-work="Монолитные работы">
-      <img src="img/monolit.jpg" alt="" width="1500" height="1000" loading="lazy">
-      <div class="card-body">
-        <h3>Монолитные работы</h3>
-        <p>Ставим опалубку, вяжем арматуру, укладываем бетон и ухаживаем за ним, пока он набирает прочность.</p>
-        <ul class="tags"><li>Фундаменты</li><li>Стены и колонны</li><li>Перекрытия</li><li>Лестницы и пандусы</li></ul>
-      </div>
-    </article>
-    <article class="card" data-work="Благоустройство">
-      <img src="img/blago.jpg?v=2" alt="" width="1500" height="1000" loading="lazy">
-      <div class="card-body">
-        <h3>Благоустройство</h3>
-        <p>Готовим основание, ставим бортовой камень, мостим дорожки и озеленяем территорию.</p>
-        <ul class="tags"><li>Дорожки и проезды</li><li>Площадки</li><li>Газоны и посадки</li><li>Малые формы</li></ul>
-      </div>
-    </article>
-  </div>
-
-  <h3 class="sub">Другие строительные работы</h3>
-  <div class="mosaic">
-    <article class="tile wide" data-work="Земляные работы"><div><h4>Земляные работы</h4><p>Котлованы, траншеи, обратная засыпка, планировка участка</p></div><img src="img/zemlya.jpg" alt="" width="900" height="600" loading="lazy"></article>
-    <article class="tile" data-work="Каменная кладка"><div><h4>Каменная кладка</h4><p>Стены и перегородки из кирпича и блоков</p></div></article>
-    <article class="tile" data-work="Кровля"><div><h4>Кровля</h4><p>Плоские и скатные крыши, утепление, гидроизоляция</p></div></article>
-    <article class="tile wide" data-work="Фасады"><div><h4>Фасады</h4><p>Утепление, штукатурка, навесные системы</p></div><img src="img/fasad.jpg" alt="" width="900" height="600" loading="lazy"></article>
-    <article class="tile wide" data-work="Инженерные сети"><div><h4>Инженерные сети</h4><p>Водопровод, канализация, дренаж, отопление</p></div><img src="img/seti.jpg" alt="" width="900" height="600" loading="lazy"></article>
-    <article class="tile wide" data-work="Демонтаж"><div><h4>Демонтаж</h4><p>Разборка стен, перегородок и старых покрытий</p></div></article>
-    <article class="tile wide haze" data-work="Поставка материалов"><div><h4>Поставка материалов</h4><p>Закупаем стройматериалы оптом и привозим на площадку</p></div></article>
+  <h3 class="sub" id="drugie">Общестроительные работы</h3>
+  <div class="works">
+    <article class="work"><img src="img/zemlya.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Земляные работы</h4><ul><li>Котлованы и траншеи, крепление откосов</li><li>Водопонижение, вывоз грунта</li><li>Обратная засыпка слоями, уплотнение от 0,95</li></ul></div></article>
+    <article class="work"><img src="img/seti.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Инженерные сети</h4><ul><li>Водопровод из труб ПЭ100</li><li>Канализация и дренаж, железобетонные колодцы</li><li>Теплотрассы в ППУ изоляции, гидравлические испытания</li></ul></div></article>
+    <article class="work"><img src="img/fasad.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Фасады</h4><ul><li>Штукатурные по минеральной вате</li><li>Вентилируемые с керамогранитом</li><li>Утепление от 100 до 150 мм, откосы, отливы</li></ul></div></article>
+    <article class="work"><img src="img/kladka.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Каменная кладка</h4><ul><li>Газобетон D500 и D600, кирпич от М100</li><li>Наружные стены и перегородки</li><li>Армирование, гибкие связи, перемычки</li></ul></div></article>
+    <article class="work"><img src="img/krovlya.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Кровля</h4><ul><li>Плоская, два слоя наплавляемого материала</li><li>Скатная из металла и черепицы</li><li>Утепление, воронки, примыкания</li></ul></div></article>
+    <article class="work"><img src="img/demontazh.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Демонтаж</h4><ul><li>Железобетон, кирпич, металлоконструкции</li><li>Алмазная резка проёмов с усилением</li><li>Погрузка и вывоз строительных отходов</li></ul></div></article>
+    <article class="work"><img src="img/materialy.jpg" alt="" width="900" height="600" loading="lazy"><div><h4>Поставка материалов</h4><ul><li>Бетон, арматура, кирпич, блоки</li><li>Щебень, песок, плитка, трубы</li><li>Паспорта качества и сертификаты</li></ul></div></article>
   </div>
 </section>
 
 <section class="law" id="zakupki">
-  <i class="stars" aria-hidden="true"></i>
-  <h2>Работаем по&nbsp;двум законам о&nbsp;закупках</h2>
+  <h2>Работы по&nbsp;<span class="nb">44-ФЗ</span>, <span class="nb">223-ФЗ</span> и&nbsp;частным заказам</h2>
   <div class="law-grid">
     <div class="law-item">
       <h3>44-ФЗ</h3>
-      <p>По этому закону закупают работы государственные и&nbsp;муниципальные заказчики: ведомства, администрации, казённые и&nbsp;бюджетные учреждения.</p>
+      <p>Школы, больницы, дворы, парки, административные здания</p>
+      <ul><li>Монолитные конструкции при строительстве и реконструкции</li><li>Капитальный ремонт кровель и фасадов</li><li>Благоустройство дворов, парков и территорий учреждений</li><li>Перекладка водопровода, канализации и дренажа</li></ul>
     </div>
     <div class="law-item">
       <h3>223-ФЗ</h3>
-      <p>Закон для госкомпаний, естественных монополий и&nbsp;их дочерних обществ. Правила закупки каждый заказчик описывает в&nbsp;своём положении.</p>
+      <p>Производственные площадки, склады, объекты энергетики и транспорта</p>
+      <ul><li>Фундаменты под здания и оборудование</li><li>Монолитные каркасы и подпорные стены</li><li>Проезды, стоянки и площадки с твёрдым покрытием</li><li>Внутриплощадочные сети, демонтаж старых корпусов</li></ul>
     </div>
-    <div class="law-own">
-      <h3>Частные заказы тоже берём</h3>
-      <p>Номер закупки для них не&nbsp;нужен, достаточно описать работу в&nbsp;заявке.</p>
+    <div class="law-item">
+      <h3>Частный заказ</h3>
+      <p>Жилые дома, коммерческие здания, участки</p>
+      <ul><li>Фундаменты, стены и перекрытия домов</li><li>Кладка, кровля и утепление фасада</li><li>Дренаж, подключение к наружным сетям</li><li>Мощение, подъездные пути, газоны</li></ul>
     </div>
-    <div class="law-send">
-      <h3>Что прислать для оценки</h3>
-      <ul>
-        <li>номер извещения или ссылку на закупку</li>
-        <li>техническое задание и проект</li>
-        <li>ведомость объёмов работ или смету</li>
-        <li>адрес объекта и нужные сроки</li>
-      </ul>
-      <p>Если чего-то пока нет, начните с того, что есть. Документы можно отправить на <a href="mailto:olympia1105@mail.ru">olympia1105@mail.ru</a></p>
+  </div>
+  <div class="law-send">
+    <div>
+      <h3>Пришлите документацию на&nbsp;расчёт</h3>
+      <p>Техническое задание, проект, ведомость объёмов работ</p>
     </div>
+    <a class="btn btn-light" href="mailto:olympia1105@mail.ru?subject=%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82">Отправить на почту</a>
+    <a class="btn btn-glass" href="tel:+79152868699">Позвонить</a>
   </div>
 </section>
 
+<section class="wrap" id="poryadok">
+  <h2>Этапы работ</h2>
+  <ol class="steps">
+    <li><h3>Расчёт</h3><p>Проверяем проект и ведомость объёмов, уточняем условия на площадке, составляем смету.</p></li>
+    <li><h3>Договор</h3><p>Фиксируем объёмы, стоимость, календарный график и порядок приёмки.</p></li>
+    <li><h3>Производство</h3><p>Входной контроль материалов, акты на скрытые работы, общий журнал.</p></li>
+    <li><h3>Сдача</h3><p>Акты КС-2, справки КС-3, исполнительные схемы, паспорта и протоколы испытаний.</p></li>
+  </ol>
+</section>
+
 <section class="wrap request" id="zayavka">
-  <div class="head">
-    <h2>Заявка на работы</h2>
-    <p>Выберите работы и оставьте телефон. Остальное можно обсудить в разговоре.</p>
-  </div>
+  <h2>Заявка на расчёт</h2>
   <form class="form" id="form" action="send.php" method="post">
     <fieldset>
-      <legend>Какие работы нужны</legend>
+      <legend>Виды работ</legend>
       <div class="chips" id="chips">
         <label class="chip"><input type="checkbox" name="works[]" value="Монолитные работы"><span>Монолитные работы</span></label>
         <label class="chip"><input type="checkbox" name="works[]" value="Благоустройство"><span>Благоустройство</span></label>
@@ -154,7 +182,7 @@
       </div>
     </fieldset>
     <fieldset>
-      <legend>Какой у вас заказ</legend>
+      <legend>Тип заказа</legend>
       <div class="switch">
         <label><input type="radio" name="law" value="44-ФЗ"><span>44-ФЗ</span></label>
         <label><input type="radio" name="law" value="223-ФЗ"><span>223-ФЗ</span></label>
@@ -206,7 +234,7 @@
 </section>
 
 <section class="wrap" id="kontakty">
-  <div class="head"><h2>Контакты</h2></div>
+  <h2>Контакты</h2>
   <div class="place">
     <div class="map">
       <img src="img/karta.svg" alt="Карта: набережная Новикова-Прибоя, дом 3, корпус 2" width="1200" height="720" loading="lazy">
@@ -214,7 +242,6 @@
       <a class="osm" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>
     </div>
     <div class="call" id="zakat">
-      <i class="sun" aria-hidden="true"></i>
       <a class="big" href="tel:+79152868699">+7 (915) 286-86-99</a>
       <span class="hours">По будням с 9:00 до 18:00 по&nbsp;Москве</span>
       <a class="big" href="mailto:olympia1105@mail.ru">olympia1105@mail.ru</a>
@@ -228,7 +255,7 @@
         <div><dt>ИНН</dt><dd>7751334458</dd></div>
         <div><dt>КПП</dt><dd>773401001</dd></div>
         <div><dt>ОГРН</dt><dd>1247700675804</dd></div>
-        <div class="wide-dd"><dt>Где работаем</dt><dd>Москва, вся Россия</dd></div>
+        <div class="wide-dd"><dt>География</dt><dd>Москва, вся Россия</dd></div>
         <div class="wide-dd"><dt>Основной ОКВЭД</dt><dd>41.20, строительство жилых и нежилых зданий</dd></div>
       </dl>
     </div>
@@ -237,16 +264,40 @@
 </main>
 
 <footer class="foot">
-  <nav aria-label="Разделы внизу"><a href="#raboty">Работы</a><a href="#zakupki">44-ФЗ и 223-ФЗ</a><a href="#zayavka">Заявка</a><a href="#kontakty">Контакты</a></nav>
-  <span>© 2026 ООО «Олимпия»</span>
-  <a href="politika.html">Политика конфиденциальности</a>
-  <a href="soglasie.html">Согласие на обработку данных</a>
+  <div class="foot-grid">
+    <div class="foot-co">
+      <a class="logo" href="./" aria-label="Олимпия, на главную"><svg viewBox="0 0 48 48" aria-hidden="true"><clipPath id="c2"><circle cx="24" cy="24" r="17.5"/></clipPath><linearGradient id="g2" x2="1" y2="1"><stop stop-color="#3B0D34"/><stop offset=".5" stop-color="#A3214F"/><stop offset="1" stop-color="#F0603F"/></linearGradient><circle cx="24" cy="24" r="24" fill="url(#g2)"/><g clip-path="url(#c2)" fill="#fff"><path d="M24 7.5 44 20v5.4L24 12.9 4 25.4V20z"/><path d="M24 23.5 44 32.6v5L24 28.5 4 37.6v-5z"/><path d="M21.4 9h5.2v36h-5.2zM11.4 18h4v26h-4zM32.6 18h4v26h-4z"/></g></svg><span>Олимпия</span></a>
+      <p>Монолитные работы, благоустройство и&nbsp;общестроительные работы</p>
+    </div>
+    <nav aria-label="Направления в подвале">
+      <b>Направления</b>
+      <a href="#monolit">Монолитные работы</a>
+      <a href="#blago">Благоустройство</a>
+      <a href="#drugie">Общестроительные работы</a>
+      <a href="#zakupki">44-ФЗ и 223-ФЗ</a>
+    </nav>
+    <nav aria-label="Разделы в подвале">
+      <b>Компания</b>
+      <a href="#poryadok">Этапы работ</a>
+      <a href="#zayavka">Заявка на расчёт</a>
+      <a href="#kontakty">Реквизиты и карта</a>
+    </nav>
+    <div class="foot-ct">
+      <b>Контакты</b>
+      <a href="tel:+79152868699">+7 (915) 286-86-99</a>
+      <a href="mailto:olympia1105@mail.ru">olympia1105@mail.ru</a>
+      <a href="mailto:krevskiy73@bk.ru">krevskiy73@bk.ru</a>
+      <span>По будням с 9:00 до 18:00</span>
+      <span>123103, Москва, наб. Новикова-Прибоя, д. 3, к. 2, помещ. 5/1</span>
+    </div>
+  </div>
+  <div class="foot-end">
+    <span>© 2026 ООО «Олимпия». ИНН 7751334458, КПП 773401001, ОГРН 1247700675804</span>
+    <a href="politika.html">Политика конфиденциальности</a>
+    <a href="soglasie.html">Согласие на обработку данных</a>
+  </div>
 </footer>
 
-<div class="bar" id="bar" hidden>
-  <span id="bar-text" aria-live="polite"></span>
-  <a class="btn btn-light btn-s" href="#zayavka">Перейти к заявке</a>
-</div>
-<script src="script.js?v=3" defer></script>
+<script src="script.js?v=5" defer></script>
 </body>
 </html>

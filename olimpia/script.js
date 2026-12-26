@@ -1,51 +1,6 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var form = $('form'), bar = $('bar'), ok = $('ok'), fail = $('fail');
-  var boxes = [].slice.call(form.querySelectorAll('input[name="works[]"]'));
-  var tiles = [].slice.call(document.querySelectorAll('[data-work]'));
-  var pastForm = false;
-
-  function box(name) { return boxes.filter(function (b) { return b.value === name; })[0]; }
-  function plural(n) {
-    var a = n % 10, b = n % 100;
-    if (a === 1 && b !== 11) return n + ' работа';
-    if (a > 1 && a < 5 && (b < 12 || b > 14)) return n + ' работы';
-    return n + ' работ';
-  }
-
-  // Кнопки «в заявку» на карточках работ связаны с галочками в форме
-  tiles.forEach(function (t) {
-    var big = t.classList.contains('card'), b = document.createElement('button');
-    b.type = 'button';
-    b.className = big ? 'btn btn-haze add' : 'plus';
-    if (!big) b.setAttribute('aria-label', 'Добавить в заявку: ' + t.dataset.work);
-    b.addEventListener('click', function () {
-      var c = box(t.dataset.work);
-      c.checked = !c.checked;
-      sync();
-    });
-    (big ? t.querySelector('.card-body') : t).appendChild(b);
-  });
-
-  function sync() {
-    tiles.forEach(function (t) {
-      var on = box(t.dataset.work).checked, b = t.querySelector('button');
-      t.classList.toggle('on', on);
-      if (t.classList.contains('card')) b.textContent = on ? 'Убрать из заявки' : 'Добавить в заявку';
-      else b.setAttribute('aria-pressed', on);
-    });
-    var n = boxes.filter(function (b) { return b.checked; }).length;
-    if (n) $('bar-text').textContent = 'В заявке ' + plural(n);
-    bar.hidden = !n || pastForm;
-  }
-  boxes.forEach(function (b) { b.addEventListener('change', sync); });
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (e) {
-      pastForm = e[0].isIntersecting || e[0].boundingClientRect.top < 0; // форма видна или уже пролистана
-      sync();
-    }).observe($('zayavka'));
-  }
-  sync();
+  var form = $('form'), ok = $('ok'), fail = $('fail');
 
   // Проверка полей
   function digits(v) { return v.replace(/\D/g, ''); }
@@ -93,7 +48,7 @@
       .then(function (r) { return r.json(); })
       .then(function (r) {
         if (!r.success) throw new Error(r.message || '');
-        form.reset(); sync();
+        form.reset();
         form.hidden = true; ok.hidden = false; ok.focus();
       })
       .catch(function () {
@@ -104,7 +59,7 @@
   });
   $('again').addEventListener('click', function () { ok.hidden = true; form.hidden = false; $('f-name').focus(); });
 
-  // Горизонт в блоке о законах и закат в контактах идут вслед за прокруткой
+  // Свет у горизонта в тёмных блоках разгорается вслед за прокруткой
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches, wait = false;
   var scenes = [document.querySelector('.law'), $('zakat')];
   function paint() {
