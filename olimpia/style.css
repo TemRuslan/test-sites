@@ -278,6 +278,7 @@ section[id]{scroll-margin-top:92px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media (max-width:350px){
+  .firm dl{grid-template-columns:1fr}
   .top .btn{padding:0 13px;font-size:15px}
   .logo{gap:7px;font-size:20px}.logo svg{width:32px;height:32px}
   .switch span{padding:0 5px;font-size:15px}
